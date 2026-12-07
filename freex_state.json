@@ -234,6 +234,24 @@
             ],
             "first_detected": "2026-11-22T22:30:45.506155+09:00",
             "photo_notified": true
+        },
+        "2026 JAPAN OPEN　　第６戦_アルクスポンド焼津": {
+            "players": [
+                {
+                    "name": "西澤 玲太",
+                    "image": "https://freex-areatrout.com/wp-content/uploads/2026/02/S__115777545.jpg"
+                },
+                {
+                    "name": "島田 駿（41）",
+                    "image": "https://freex-areatrout.com/wp-content/uploads/2026/02/S__115777546.jpg"
+                },
+                {
+                    "name": "岩間 大輔（44）",
+                    "image": "https://freex-areatrout.com/wp-content/uploads/2026/02/S__115777547.jpg"
+                }
+            ],
+            "first_detected": "2026-12-07T11:15:45.406633+09:00",
+            "photo_notified": true
         }
     },
     "blog_entry_list": {
